@@ -103,6 +103,67 @@ Master's  
 ---
 
 ```
+1. SILENCE
+2. COURAGE
+3. READINESS--COUNTER-INTELLIGENCE
+4. ESSENCE, FAITH, POWER, GREATNESS
+
+        History                       ROBOT ANIMAL| ANIMAL ROBOT   Accurate, Discipline, Realistic       Good character, Progressive, Hardworking
+                                                                   -------------------------------       --------------------------------------------     
+Observation                                                        Harmonious, Integrated, Industry      Know, Connect the dots, Competitive
+Behaviour
+        Game Theory
+
+----------------------------------------------------------------------
+TRUTH & WISDOM - CRIME & FED LAW                    - Bank Loan
+BEAUTY -         CORRUPTION & DRUGS                 - Business Corporation & Cooperatives
+RESISTANCE -     STINGY JUSTICE & DESTRUCTIVE CRIME - Workers
+__________________________________________________________________
+WHY->INTERNAL-APPROACH-Spirit           
+                             Service/Work/Duty                                             FIRE ---> Objective-Pressure, Interface-Sugar, Entanglement-, Aids
+                             Dominace                      
+                                              Knowledge&Wisdom                             Conscious--Unconscious
+                                              Lack of Knowledge&Wisdom
+                             Creative/Improvement Change                                   Sustainable--Unsustainable
+                             Destruction
+                                              Integrity                                    Stable--Unstable 
+                                              Corruption    
+__________________________________________________________________
+HOW->INTRINSIC-PSYCHOLOGY-Soul&Mind   
+                               Relavance in Time and Context
+                               Adapt
+                               Perfect performance and Scalability
+_________________________________________________________________
+WHAT-> EXTERNAL-PERFORMANCE-Body             
+                                Security
+                                Income
+                                Cashflow
+                                Balancesheet
+                                High Return/Cost of acquiring Asset or Production cost   
+
+--------------------------------------------------------------------
+Don't Know--Naive   - CON                     - Kill--Illusion
+Foolish             - Experiment              - Steal--Blackmail 
+Stupid/REtard       - Doing Another's Bidding - Destruction--Betrayal
+
+
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                                                         SYSTEM
+                                                                                         FEEL[Perceive]---> Accurate
+                                                                                   REPUTATION[Perception]---> Average  
+                                                                                         LOGOS--LOGIC---> Add up
+                                                                                         SYSTEM  
+                                                                                                
+Cybersecurity                                                                            Network Management Infrastructure          Finance Software
+Information, Software, Finance, Business, Religion, Political Governance                                                     Marketing 
+                                                                                                                                    Industrial & Farming Production    
+_____________________________________________________________________________________________________________________________________________________________________________
+
+```
+
+---
+
+```
 🚀🚀🚀👉👉👉 STRENGTH AND TOTAL CONTROL
 🚀🚀🚀👉👉👉 A+ SILENCE---FEEL  
 
@@ -14832,7 +14893,13 @@ Fingr && Spm IN
 
 - RBTV77  https://rbtv77.io/rbtv77-web/
 - RBTV77 apk on Daniel_project ---> RBTV_rbtv77.apk
-
+  
+---
+# DOGS
+- Cane Corso
+- Perro Pampa Argentino
+- Dogo Argentino
+  
 ---
 
 NOVIA billing.novia.co.ke/login: fnjm0119  -> 0215
