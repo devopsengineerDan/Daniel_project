@@ -136,12 +136,12 @@ HOW->INTRINSIC-PSYCHOLOGY-Soul&Mind
                                Perfect performance and Scalability
 _________________________________________________________________
 WHAT-> EXTERNAL-PERFORMANCE-Body             
-                                Security
-                                Income
-                                Cashflow
+                                SECURITY && BULL
+                                ROI ---> Return on Investment based on Time
+                                Income---> Amount
+                                Cashflow---> Frequency in Speed & Intervals/Number of times
                                 Balancesheet
                                 High Return/Cost of acquiring Asset or Production cost   
-
 --------------------------------------------------------------------
 Don't Know--Naive   - CON                     - Kill--Illusion
 Foolish             - Experiment              - Steal--Blackmail 
