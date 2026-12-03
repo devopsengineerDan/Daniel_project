@@ -1,4 +1,4 @@
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+A%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 *Mogire Victor Maranga UNITS IMAGE + DETAILS 5(registrar,skul,dep<->examdean,list,financeVICTORCOMPLETESTATUS)-2(scripts,letter)
 *Shilla 2(scripts,letter)
 @@CHARITY -> 0721581667
@@ -120,7 +120,7 @@ TRUTH & WISDOM - CRIME & FED LAW                    - Bank Loan
 BEAUTY -         CORRUPTION & DRUGS                 - Business Corporation & Cooperatives
 RESISTANCE -     STINGY JUSTICE & DESTRUCTIVE CRIME - Workers
 __________________________________________________________________
-WHY->INTERNAL-APPROACH-Spirit           
+UPWARD---WHY->INTERNAL-APPROACH-Spirit  ---> Zillion - I AM         
                              Service/Work/Duty                                             FIRE ---> Objective-Pressure, Interface-Sugar, Entanglement-, Aids
                              Dominace                      
                                               Knowledge&Wisdom                             Conscious--Unconscious
@@ -130,12 +130,12 @@ WHY->INTERNAL-APPROACH-Spirit
                                               Integrity                                    Stable--Unstable 
                                               Corruption    
 __________________________________________________________________
-HOW->INTRINSIC-PSYCHOLOGY-Soul&Mind   
+STAGNANT---HOW->INTRINSIC-PSYCHOLOGY-Soul&Mind  ---> Trillion - GREW UP
                                Relavance in Time and Context
                                Adapt
                                Perfect performance and Scalability
 _________________________________________________________________
-WHAT-> EXTERNAL-PERFORMANCE-Body             
+DOWNWARD---WHAT-> EXTERNAL-PERFORMANCE-Body ---> Billion - BORN            
                                 SECURITY && BULL
                                 ROI ---> Return on Investment based on Time
                                 Income---> Amount
@@ -143,9 +143,9 @@ WHAT-> EXTERNAL-PERFORMANCE-Body
                                 Balancesheet
                                 High Return/Cost of acquiring Asset or Production cost   
 --------------------------------------------------------------------
-Don't Know--Naive   - CON                     - Kill--Illusion
-Foolish             - Experiment              - Steal--Blackmail 
-Stupid/REtard       - Doing Another's Bidding - Destruction--Betrayal
+Don't Know/Naive/Novice   - CON                             - Kill--Illusion
+Foolish                   - EXPERIMENT                      - Steal--Blackmail 
+Stupid/Retard             - VICTIM[Doing Another's Bidding] - Destruction--Betrayal
 
 
 _____________________________________________________________________________________________________________________________________________________________________________
