@@ -104,10 +104,11 @@ Master's  
 ---
 
 ```
-1. SILENCE
-2. COURAGE
-3. READINESS--COUNTER-INTELLIGENCE
-4. ESSENCE, FAITH, POWER, GREATNESS
+1. DOUBLE SILENCE
+2. SILENCE
+3. COURAGE
+4. READINESS--COUNTER-INTELLIGENCE
+5. ESSENCE, FAITH, POWER, GREATNESS
 
         History                       ROBOT ANIMAL| ANIMAL ROBOT   Accurate, Discipline, Realistic       Good character, Progressive, Hardworking
                                                                    -------------------------------       --------------------------------------------     
@@ -116,9 +117,9 @@ Behaviour
         Game Theory
 
 ----------------------------------------------------------------------
-TRUTH & WISDOM - CRIME & FED LAW                    - Bank Loan
-BEAUTY -         CORRUPTION & DRUGS                 - Business Corporation & Cooperatives
-RESISTANCE -     STINGY JUSTICE & DESTRUCTIVE CRIME - Workers
+TRUTH & WISDOM - CRIME & FED LAW                    - Bank Loan                            - Don't Know -> Professional handle it
+BEAUTY         - CORRUPTION & DRUGS                 - Business Corporation & Cooperatives  - Prosecution Deferrement -> Not being strict with compliance
+RESISTANCE     - STINGY JUSTICE & DESTRUCTIVE CRIME - Workers                              - Identity Theft -> Proxy
 __________________________________________________________________
 UPWARD---WHY->INTERNAL-APPROACH-Spirit  ---> Zillion - I AM         
                              Service/Work/Duty                                             FIRE ---> Objective-Pressure, Interface-Sugar, Entanglement-, Aids
@@ -154,7 +155,8 @@ ________________________________________________________________________________
                                                                                    REPUTATION[Perception]---> Average  
                                                                                          LOGOS--LOGIC---> Add up
                                                                                          SYSTEM  
-                                                                                                
+
+                                                                                               
 Cybersecurity                                                                            Network Management Infrastructure          Finance Software
 Information, Software, Finance, Business, Religion, Political Governance                                                     Marketing 
                                                                                                                                     Industrial & Farming Production    
