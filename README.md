@@ -914,6 +914,11 @@ B) EPIC/EXTREME
 
 
 -------------------------------------------------------------------------------------------------------------
+
+🧨 STRATEGY
+🧨 PSYCHOLOGY
+🧨 RISK MANAGEMENT
+
 ✅ SENTIMENTAL ANALYSIS ---> AWARENESS / CANNOT CHEAT THE GRIND
 ✅ TECHNICAL ANALYSIS ---> ENTRY , TAKE PROFIT / EXIT, STOP LOSS
 ✅ FUNDAMENTAL ANALYSIS ---> VOLATILITY, LIQUIDITY, TREND
