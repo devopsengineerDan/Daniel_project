@@ -120,6 +120,10 @@ Behaviour
 TRUTH & WISDOM - CRIME & FED LAW                    - Bank Loan                            - Don't Know -> Professional handle it
 BEAUTY         - CORRUPTION & DRUGS                 - Business Corporation & Cooperatives  - Prosecution Deferrement -> Not being strict with compliance
 RESISTANCE     - STINGY JUSTICE & DESTRUCTIVE CRIME - Workers                              - Identity Theft -> Proxy
+----------------------------------------------------------------------
+Observation  - Objective    - Krishna-- Character
+Interface    - Involuntary  - Karma-- Reputation 
+Entanglement - Subjective   - Reactive-- Physical state
 __________________________________________________________________
 UPWARD---WHY->INTERNAL-APPROACH-Spirit  ---> Zillion - I AM         
                              Service/Work/Duty                                             FIRE ---> Objective-Pressure, Interface-Sugar, Entanglement-, Aids
@@ -144,9 +148,9 @@ DOWNWARD---WHAT-> EXTERNAL-PERFORMANCE-Body ---> Billion - BORN
                                 Balancesheet
                                 High Return/Cost of acquiring Asset or Production cost   
 --------------------------------------------------------------------
-Don't Know/Naive/Novice   - CON                             - Kill--Illusion
-Foolish                   - EXPERIMENT                      - Steal--Blackmail 
-Stupid/Retard             - VICTIM[Doing Another's Bidding] - Destruction--Betrayal
+IGNORANCE-Don't Know/Naive/Novice   - CON                             - Kill--Illusion
+DISEASE-Foolish                     - EXPERIMENT                      - Steal--Blackmail 
+POVERTRY-Stupid/Retard              - VICTIM[Doing Another's Bidding] - Destruction--Betrayal
 
 
 _____________________________________________________________________________________________________________________________________________________________________________
