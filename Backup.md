@@ -7854,7 +7854,12 @@ Kevin Rose - Python Indent
 ✅ [INTELLICODE]
 Microsoft Intellicode Plugins
 ✅ [RUST]
+-----------------
+USE ZED EDITOR
+rustup  + cargo
 rust-analyzer
+clippy + rustfmt
+-----------------
 CodeLLDB
 Even Better TOML
 crates
