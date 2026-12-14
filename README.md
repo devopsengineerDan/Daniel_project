@@ -496,7 +496,7 @@ If price is below the level, it is Fair OK to BUY. Slightly above, price is Expe
 If Stock Index price is Above National Treasuries price, price is Favourable hence BUY.
 If Stock Index price is Below National Treasuries price, price is Unfavourable hence SELL.(Earnings is Bad compared to investors with Zero exposure to Risk)
 
-3. BUY LOW SELL
+3. BUY LOW SELL HIGH
 
 4. OWN BUSINESS, AND LARGEST %PERCENTAGE 
 ```
