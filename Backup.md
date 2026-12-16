@@ -14634,7 +14634,7 @@ VIDEOS + 2GIT + Printing + (Block Chain & Datastructures Summary Table)
 
 -> {2Networks+kvmConfigurations, *Subnetting*}Cybersecurity
 
-🚀-> Network Security + Algorithm Design
+🚀-> Network Security + Algorithm Design + Algorithm + Dynamic Programming ===> MIT OpenCourseWare
 🚀-> VIOLENT PYTHON + BLACK HAT PYTHON
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
@@ -14706,10 +14706,21 @@ Dangerous Code Hidden in Plain Sight for 12 years -> https://www.youtube.com/wat
 
 
 🚀 NETWORK ANALYSIS
-==================================================> 1ST FREE TIME Network Security Videos
+==================================================> 1ST
+Network Security MIT OpenCourseWare Videos
 
 
 
+🚀 DESIGN ANALYSIS && ALGORITHMS
+==================================================> 2ND  
+Design and Analysis of Algorithms MIT OpenCourseWare Videos
+Introduction to Algorithms MIT OpenCourseWare Videos
+
+
+
+🚀 DYNAMIC PROGRAMMING
+==================================================> 3RD
+Dynamic Programming MIT OpenCourseWare Videos
 
 
 
