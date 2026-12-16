@@ -110,11 +110,11 @@ Master's  
 4. READINESS--COUNTER-INTELLIGENCE
 5. ESSENCE, FAITH, POWER, GREATNESS
 
-        History                       ROBOT ANIMAL| ANIMAL ROBOT   Accurate, Discipline, Realistic       Good character, Progressive, Hardworking
-                                                                   -------------------------------       --------------------------------------------     
-Observation                                                        Harmonious, Integrated, Industry      Know, Connect the dots, Competitive
+             👉 Kabbalah (Essence, Spirit, Conscious)                     ROBOT ANIMAL| ANIMAL ROBOT            Accurate, Scope Discipline, Realistic       Good character, Progressive, Hardworking
+👉 Secret && History (Civilization)                                       -------------------------------       --------------------------------------------     
+Observation                                                            Harmonious, Integrated, Industry      Know, Connect the dots, Competitive
 Behaviour
-        Game Theory
+             👉 Game Theory (Geopolitics && Jurisdiction)
 
 ----------------------------------------------------------------------
 TRUTH & WISDOM - CRIME & FED LAW                    - Bank Loan                            - Don't Know -> Professional handle it
