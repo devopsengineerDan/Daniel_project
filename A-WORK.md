@@ -41,6 +41,8 @@ Financial governance support through policy development, internal control review
 
 # SOFTWARE
 ### BANKING AND TRADING SOFTWARE ===> https://www.stt-software.com/solutions/exchange-solutions
+### BLOCKCHAIN ===> https://quant.network/
+
 ### BEST PRACTICES ===> https://devopsengineerdan.github.io/firstproject/SACCO_Management_Software
 - BANKS Regulator -> CBK 
 - SACCOS Regulator -> SASRA
