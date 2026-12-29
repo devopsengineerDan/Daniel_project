@@ -3794,6 +3794,8 @@ PepperstoneBS Razor__RazorAcc__  -> Afg*&971@DT
 
 
 PEPPERSTONE_SECURE_CLIENT ---> https://secure.pepperstone.com/login ---> sterlingtuitioncentre0@gmail.com --- NgigiTHe@#*&7891 
+BYBIT ---> sterlingtuitioncentre0@gmail.com --- AlphaNgigiTHe@#*&7891 
+OKX   ---> sterlingtuitioncentre0@gmail.com --- GreatNgigiTHe@#*&7891 
 
 PepperstoneBS Standard__Commodity__  -> T057@#%TakeGT!A
 PepperstoneBS Standard__Double-down__  -> AfgkZ&*53#78
