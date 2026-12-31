@@ -100,11 +100,23 @@ Master's  
 - A SHOT AT NATURE, LIFE, NATURE.
 - FORTUNE NEVER REWARDS THE MAN WHO HESITATES UNDER SAFE LIGHT. SHE REWARDS THE ONE WILLING to MOVE BEFORE CERTAINITY ARRIVES. [👉STRICT]
 - THE UNIVERSE/WORLD IS ROUND YOU HAVE THE CORNERS [👉FEEL]
+---
+
+- REAL -- SUPREME DEUS BULL ZEUS GOD ZEUS -- Snake Lion Bull Eagle Lion Snake 
+- LAZY -- Reluctant
+- STUPID -- Doesn't Get it
+- ADAPT - Adapts to the thinking of the world
+- STUPID - Want the world to adapt to his thinking
   
 ---
 
+🧨COMMON SENSE        KNOW                  ACCURATE
+🧨HARMONY             🧨CONNECT THE DOTS    DISCIPLINE WITHIN SCOPE
+INTEGRATED            COMPETITIVE           🧨REALISTIC
+INDUSTRY
+
 ```
-1. DOUBLE SILENCE
+1. SECRET-SILENCE
 2. SILENCE
 3. COURAGE
 4. READINESS--COUNTER-INTELLIGENCE
@@ -121,18 +133,18 @@ TRUTH & WISDOM - CRIME & FED LAW                    - Bank Loan                 
 BEAUTY         - CORRUPTION & DRUGS                 - Business Corporation & Cooperatives  - Prosecution Deferrement -> Not being strict with compliance
 RESISTANCE     - STINGY JUSTICE & DESTRUCTIVE CRIME - Workers                              - Identity Theft -> Proxy
 ----------------------------------------------------------------------
-Observation  - Objective    - Krishna-- Character
-Interface    - Involuntary  - Karma-- Reputation 
-Entanglement - Subjective   - Reactive-- Physical state
+Observation  - Objective    - Krishna-- Character  - Sin
+Interface    - Involuntary  - Karma-- Reputation   - Disease 
+Entanglement - Subjective   - Reactive-- Physical state - Wretechedness/Anguish
 __________________________________________________________________
 UPWARD---WHY->INTERNAL-APPROACH-Spirit  ---> Zillion - I AM         
-                             Service/Work/Duty                                             FIRE ---> Objective-Pressure, Interface-Sugar, Entanglement-, Aids
-                             Dominace                      
-                                              Knowledge&Wisdom                             Conscious--Unconscious
-                                              Lack of Knowledge&Wisdom
-                             Creative/Improvement Change                                   Sustainable--Unsustainable
+                             Service/Work/Duty                                             🧨FIRE ---> Objective-Pressure, Interface-Sugar, Entanglement-, Aids
+                             Dominace                                                      🧨 NOTRUST|TRUST, HONOUR, FEEL -- FRIENDSHIP
+                                              Knowledge && Wisdom                          🧨Conscious--Unconscious
+                                              Lack of Knowledge && Wisdom
+                             Creative/Improvement Change                                   🧨Sustainable--Unsustainable
                              Destruction
-                                              Integrity                                    Stable--Unstable 
+                                              Integrity                                    🧨Stable--Unstable 
                                               Corruption    
 __________________________________________________________________
 STAGNANT---HOW->INTRINSIC-PSYCHOLOGY-Soul&Mind  ---> Trillion - GREW UP
@@ -150,7 +162,7 @@ DOWNWARD---WHAT-> EXTERNAL-PERFORMANCE-Body ---> Billion - BORN
 --------------------------------------------------------------------
 IGNORANCE-Don't Know/Naive/Novice   - CON                             - Kill--Illusion
 DISEASE-Foolish                     - EXPERIMENT                      - Steal--Blackmail 
-POVERTRY-Stupid/Retard              - VICTIM[Doing Another's Bidding] - Destruction--Betrayal
+POVERTY-Stupid/Retard              - VICTIM[Doing Another's Bidding] - Destruction--Betrayal
 
 
 _____________________________________________________________________________________________________________________________________________________________________________
